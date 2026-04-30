@@ -1,0 +1,27 @@
+target/
+Cargo.lock
+
+# Pre-built circuit files (generated at runtime)
+circuit_depth*.bin
+
+# Proof output
+zk_proofs/
+proofs/
+
+# Logs
+logs/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
